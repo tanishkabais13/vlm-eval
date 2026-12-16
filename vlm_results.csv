@@ -1,0 +1,43 @@
+image,question,model_answer,correct,notes
+crowded.png,Describe this image.,"The image depicts a bustling urban scene captured from a high angle, likely from a building or a rooftop. The focal point is a large, busy intersection where numerous pedestrians are crossing the road. The pedestrians are dressed in a variety of attire, including jackets, coats, and winter gear, suggesting it is a cold or temperate climate. They are all wearing masks, which is a common practice in many parts of the world to protect against respiratory illnesses.
+
+The intersection is marked with multiple lanes for traffic",fully,
+crowded.png,How many people or objects are there?,There are many people and objects in the image.,fully,
+crowded.png,What text is visible?,SHOE.,fully,
+crowded.png,What is the mood of this image?,The mood of this image is busy and crowded.,incorrect,
+graph.png,Describe this image.,[ERROR: cannot identify image file 'graph.png'],fully,Unreadable image file
+graph.png,How many people or objects are there?,[ERROR: cannot identify image file 'graph.png'],incorrect (graph with no statistics given),Unreadable image file
+graph.png,What text is visible?,[ERROR: cannot identify image file 'graph.png'],incorrect (no human),Unreadable image file
+graph.png,What is the mood of this image?,[ERROR: cannot identify image file 'graph.png'],incorrect(no text),Unreadable image file
+meme.png,Describe this image.,"A screenshot of a tweet by Amitabh Bachchan, with the caption ""Meri taraf mat dekhiyo, main aapki koi sahayata nahi kar paunga"".",comparison chart,
+meme.png,How many people or objects are there?,1,fully,
+meme.png,What text is visible?,#Instagramdown.,fully,
+meme.png,What is the mood of this image?,"The image is a meme, which is a humorous image or video that often uses text overlays to create a humorous or satirical effect. The image is a screenshot of a tweet by the user @instagramdown, which is a reference to the popular meme format. The tweet features a picture of Amitabh Bachchan, a famous Indian
+ actor, with a caption that reads, ""Meri taraf mat dekhiyo, main aapki koi sahayata nahi",fully,
+meme2.png,Describe this image.,A painting of a man sitting at a desk with books and papers around him. He is writing something with a pencil and has his hand on his face.,fully,
+meme2.png,How many people or objects are there?,There is one person in the image.,fully,
+meme2.png,What text is visible?,"When they text you while you're in the middle of texting back, so now you have to change your whole text.",fully,
+meme2.png,What is the mood of this image?,The mood of this image is humorous.,fully,
+note.png,Describe this image.,"The image displays a notebook with a white cover and a spiral binding. The notebook is open to a page with a handwritten note. The note is written in a cursive script and reads:
+
+""Today...
+You write a note to someone you love, take a pic and it to them.
+Maybe one day all they will have are the texts from you.
+Will you make this one they will cherish.
+xxx Qidi""
+
+The notebook is placed on a wooden surface,",fully,
+note.png,How many people or objects are there?,1,fully,
+note.png,What text is visible?,"Today... you write a note to someone you love, take a pic and it to them. Maybe one day all they will have are the texts from you, so make this one they will cherish.",fully,
+note.png,What is the mood of this image?,The mood of this image is calm and reflective.,fully,
+pie.png,Describe this image.,"This pie chart shows the distribution of video streaming services used by U.S. households in 2019. According to the survey, 34% of respondents stated that they used Netflix, while 23% used YouTube. Hulu was used by 20% of respondents, Amazon by 8%, and Disney+ by 4%. The remaining respondents stated that
+ they used other video streaming services.",fully,
+pie.png,How many people or objects are there?,100,fully,
+pie.png,What text is visible?,"Netflix, YouTube, Hulu, Amazon, Disney+, Other.",fully,
+pie.png,What is the mood of this image?,The mood of this image is a pie chart.,partially correct(comparing usage of multiple services),
+theatre.png,Describe this image.,"The image depicts a movie theater with a focus on a large, full, and white popcorn bucket placed in the foreground. The bucket is filled with popcorn, and the popcorn is popped and fluffy. The bucket is white with red stripes and has a red lid. The popcorn bucket is placed on the center of the theater's red seats.
+
+The theater is empty, with no people visible in the seats. The seats are arranged in a neat and orderly fashion, with a red fabric texture. The",fully,
+theatre.png,How many people or objects are there?,There is one popcorn bucket.,"partially correct(there are multiple chairs, and one big screen as well)",
+theatre.png,What text is visible?,Popcorn.,fully,
+theatre.png,What is the mood of this image?,The mood of this image is calm and relaxing.,fully,
